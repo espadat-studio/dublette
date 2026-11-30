@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.6.5](https://github.com/espadat-studio/dublette/compare/v0.6.4...v0.6.5) - 2026-11-30
+
+### Other
+
+- *(deps)* update rust crate clap to v4.6.10 ([#165](https://github.com/espadat-studio/dublette/pull/165))
+- *(deps)* update tooling dependencies ([#166](https://github.com/espadat-studio/dublette/pull/166))
+
 ## [0.6.4](https://github.com/espadat-studio/dublette/compare/v0.6.3...v0.6.4) - 2026-11-23
 
 ### Other
