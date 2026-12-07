@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.6.6](https://github.com/espadat-studio/dublette/compare/v0.6.5...v0.6.6) - 2026-12-07
+
+### Other
+
+- *(deps)* update tooling dependencies ([#168](https://github.com/espadat-studio/dublette/pull/168))
+- *(deps)* update runtime dependencies ([#169](https://github.com/espadat-studio/dublette/pull/169))
+
 ## [0.6.5](https://github.com/espadat-studio/dublette/compare/v0.6.4...v0.6.5) - 2026-11-30
 
 ### Other
