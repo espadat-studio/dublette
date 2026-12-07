@@ -18,9 +18,9 @@ run = "cargo nextest run"
 [tools]
 "cargo:cargo-nextest" = "0.9.152"
 "cargo:convco" = "0.7.2"
-"aqua:dprint/dprint" = "0.65.0"
-hk = "2.14.0"
-node = "26.13.1"
+"aqua:dprint/dprint" = "0.66.2"
+hk = "2.15.0"
+node = "26.14.0"
 pkl = "0.33.1"
 rust = "1.100.1"
 
