@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.6.7](https://github.com/espadat-studio/dublette/compare/v0.6.6...v0.6.7) - 2026-12-17
+
+### Other
+
+- *(deps)* update runtime dependencies ([#171](https://github.com/espadat-studio/dublette/pull/171))
+- *(deps)* bump semver from 7.8.5 to 7.8.6 in /docs in the npm_and_yarn group across 1 directory ([#173](https://github.com/espadat-studio/dublette/pull/173))
+- *(deps)* update tooling dependencies ([#172](https://github.com/espadat-studio/dublette/pull/172))
+
 ## [0.6.6](https://github.com/espadat-studio/dublette/compare/v0.6.5...v0.6.6) - 2026-12-07
 
 ### Other
