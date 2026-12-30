@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.6.8](https://github.com/espadat-studio/dublette/compare/v0.6.7...v0.6.8) - 2026-12-30
+
+### Other
+
+- *(deps)* update runtime dependencies (major) ([#178](https://github.com/espadat-studio/dublette/pull/178))
+- *(deps)* update tooling dependencies ([#177](https://github.com/espadat-studio/dublette/pull/177))
+- *(deps)* bump postcss-selector-parser from 7.1.7 to 7.2.1 in /docs in the npm_and_yarn group across 1 directory ([#176](https://github.com/espadat-studio/dublette/pull/176))
+- *(deps)* bump parse5 from 7.3.0 to 8.1.1 in /docs in the npm_and_yarn group across 1 directory ([#175](https://github.com/espadat-studio/dublette/pull/175))
+
 ## [0.6.7](https://github.com/espadat-studio/dublette/compare/v0.6.6...v0.6.7) - 2026-12-17
 
 ### Other
